@@ -1,0 +1,1 @@
+"""SlideGenius AI backend package."""
